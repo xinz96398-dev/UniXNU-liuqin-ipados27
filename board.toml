@@ -16,7 +16,7 @@ kit = "sheng"
 # Standard liuqin LUN 0 GPT places userdata (sda35) at first_lba = 0x2A1600 (2758144):
 #   last_lba = 0x2A1600 + 0x73D3DFB - 1 = 0x76753FA (124212218)
 first_lba = 2758144
-last_lba = 124212218
+last_lba = 61731834
 lba_bytes = 4096
 
 [components]
@@ -246,7 +246,7 @@ kernel_args = [
 tool = "scripts/build-boot-runtime.py"
 target = "ios27"
 build = "24A446"
-data_gib = 440
+data_gib = 201
 skip_setup = true
 trust_components = ["StaticTrustCache", "Cryptex1,SystemTrustCache", "Cryptex1,AppTrustCache"]
 wallpapers = ["ipados27", "ipados27-floating"]
